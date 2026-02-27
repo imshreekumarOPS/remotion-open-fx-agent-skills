@@ -1,0 +1,32 @@
+{
+    "name": "remotion-open-fx-agent-skills",
+    "version": "1.1.0",
+    "description": "Agent skills for remotion-open-fx package — organized documentation and instructions for AI agents to work with Remotion animations, components, effects, and transitions.",
+    "main": "index.js",
+    "files": [
+        "remotion-animations",
+        "remotion-components",
+        "remotion-effects",
+        "remotion-overlays",
+        "remotion-transitions",
+        "README.md"
+    ],
+    "keywords": [
+        "remotion",
+        "agent-skills",
+        "ai-agent",
+        "documentation",
+        "animations",
+        "effects"
+    ],
+    "author": "Indrajit Chandra",
+    "license": "MIT",
+    "homepage": "https://github.com/indrajit/remotion-pak#readme",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/indrajit/remotion-pak.git"
+    },
+    "bugs": {
+        "url": "https://github.com/indrajit/remotion-pak/issues"
+    }
+}
